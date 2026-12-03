@@ -10,7 +10,7 @@
     6. Seguridad de los almacenamientos
 <style>
   body {
-    background-image: url("../img/Skyrim_AEGold.png");
+    background-image: url("img/Skyrim_AEGold.png");
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
