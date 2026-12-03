@@ -1,0 +1,32 @@
+site_name: SecurityManual
+site_url:
+  https://SecurityChris.com
+site_author: Cristian Ruiz Gimenez
+theme:
+  name: material
+  language: es
+  logo: img/jotaro.jpg
+  favicon: img/jotaro.jpg
+  palette:
+    scheme: 'slate'
+    accent: 'yellow'
+  font:
+    text: 'Exo 2'
+    code: 'Fira Code'
+nav:
+  - Inicio: index.md
+  - Introducción: Inicio.md
+  - Seguridad del sistema: Man-seguridad.md
+  - Tipos de virus: Tipos_de_virus.md
+  - Seguridad en Internet: Redes-mensajeria.md
+  - Seguridad de los almacenamiento: Seguridad_almacenamiento.md
+extra_css:
+  - stylesheets/extra.css
+markdown_extensions:
+  - attr_list
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
