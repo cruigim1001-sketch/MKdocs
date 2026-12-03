@@ -1,0 +1,504 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+        <meta name="author" content="Cristian Ruiz Gimenez">
+      
+      
+        <link rel="canonical" href="https://SecurityChris.com/Man-seguridad/">
+      
+      
+        <link rel="prev" href="../Inicio/">
+      
+      
+        <link rel="next" href="../Tipos_de_virus/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../img/jotaro.jpg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Seguridad del sistema - SecurityManual</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Exo+2:300,300i,400,400i,700,700i%7CFira+Code:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Exo 2";--md-code-font:"Fira Code"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="yellow">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href=".." title="SecurityManual" class="md-header__button md-logo" aria-label="SecurityManual" data-md-component="logo">
+      
+  <img src="../img/jotaro.jpg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            SecurityManual
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Seguridad del sistema
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="SecurityManual" class="md-nav__button md-logo" aria-label="SecurityManual" data-md-component="logo">
+      
+  <img src="../img/jotaro.jpg" alt="logo">
+
+    </a>
+    SecurityManual
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Inicio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introducción
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Seguridad del sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Tipos_de_virus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tipos de virus
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Redes-mensajeria/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Seguridad en Internet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Seguridad_almacenamiento/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Seguridad de los almacenamiento
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1> Mantener la seguridad del sistema operativo</h1>
+<p>Para empezar, tenemos que tener en cuenta que la seguridad dentro de un sistema operativo es una parte importante para protegernos antes cualquier ataque de virus.</p>
+<p>Las medidadas de prevención que nos ayudan son las siguientes;
+<ul>
+  <img src="../img/seguridad_operativo.png"  style="float: left; margin: 0 1.2rem 0.8rem 0; border-radius: 8px;">   <li>No descargar nada a través de páginas de dudosa procedencia y únicamente hacerlo desde las páginas que sean oficiales.
+    <br>
+    simpre al descargar algo como un archivo .exe, al ejecutarlo se abre una ventana donde nos muestra el nombre de la compañía y el origen desde donde se descargo.</li>
+    <li>Descargar las actualizaciones/archivos a través de los mecanismos ofrecidos por el fabricante.</li>
+    <br>
+</ul>
+Para las plataforma como Microsoft se puede hacer de la siguiente manera:
+<ul>
+    <li>Entrar en windows Update donde estrán los últimos parches del sistema</li><img src="../img/seguridad_operativo_2.png"  style="float: right; margin: 0 1.2rem 0.8rem 0; border-radius: 8px;"> 
+    <li>Dentro del Centro de Seguridad de windows configuramos la automatización de la descarga de actualizaciones, aunque depende de la persona lo puede dejar activado o no</li>
+    <li>Implementar los WSUS(Windows Server Update Services) de Microsoft</li> 
+</ul>
+
+<h2>Asegurar el sistema Operativo</h2>
+Una vez hemos terminado el mantenitomiento de la seguiridad, ahora pasamos a ver el sistema Operativo en donde observaremos otro de los aspectos importantes para evitar ataques/virus y con ello hacer de nuestro sistema operativo un lugar seguro tanto para nuestros archivos como para nosotros;
+<br><br>
+<ul>
+    <li><b>Evitar usar contraseñas debiles y usar contraseñas fuertes:</b>
+    <br><img src="../img/seguridad_operativo_3.png"  style="float: left; margin: 0 1.2rem 0.8rem 0; border-radius: 8px;"> 
+    Este punto es bastante importante, ya que es como si fuera nuestra puerta de casa donde ponemos pestillo para que nadie pueda entrar, si esa puerta no le ponemos pestillo pueden entrar fácilmente invitados no deseados y robar nuestras cosas.</li>
+    <br>
+    pues con la contraseña pasa lo mismo, si nosotros ponemos contraseñas débiles, los atacantes pueden entrar fácilmente y robar nuestro datos incluso los datos más sensibles.
+    <br><br>
+    Por lo tanto, debemos usar una contraseña fuerte para contraataar a los atacantes/virus como el malware y que no pueden acceder con tanta facilidad.
+    <br><br>
+    <li><b>Crear un perfil de usuario con privilegios restringidos:</b>
+    <br>
+    Este paso hay que tenerlo en cuenta si TÚ compartes tu ordenador con alguien de la familia por ejemplo.
+    <br><br>
+    Es decir,hay personas que no saben usar un ordenador y se puede meter en una página que es de dudosa procedencia, pero como e dicho, esa persona no lo sabe porque desconoce muchas cosas acerca de los virus en general
+    <br><br><img src="../img/seguridad_operativo_4.png"  style="float: right; margin: 0 1.2rem 0.8rem 0; border-radius: 8px;"> 
+    Entonces, para evitar accidentes podemos crear esos usuario con privilegios restringidos para cuando instale/ejecute algo le salte una ventanilla donde pide que el administrador introduzca su usuario y contraseña para permitir la descargar o ejecución de un archivo, así evitamos que hayan descargas imprudentes....evitando cualquier virus que se introduzca al equipo de manera accidental.
+    </li>
+    <br><br>
+    <li><b>Deshabilitar la ejecución automático de dispositivos USB:</b>
+    Los dispositivos de almacenamientos externos que se conectan a través del puerto USB lo constituyen un vector de ataque que se emplea bastante por el malware con el objetivo de propagarse.
+    </li>
+    <br><br>
+    <li><b>Configurar la visualización de archivos:</b>La mayoría de los códigos que son malicioso suelen esconderse en los sistemas con este tipo de atributos
+    </li>
+</ul>
+</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
