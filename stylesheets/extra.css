@@ -1,0 +1,26 @@
+body, p, li {
+    color: #f8fafc;
+}
+
+
+h1, h2{
+    color: #ffc532 !important;
+}
+h3, h4{
+    color: #67E8F9 !important;
+}
+.md-header {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+body{
+  background-image: url("../img/Skyrim_AEGold.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  backdrop-filter: blur(8px);
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
