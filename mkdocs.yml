@@ -5,8 +5,8 @@ site_author: Cristian Ruiz Gimenez
 theme:
   name: material
   language: es
-  logo: img/jotaro.jpg
-  favicon: img/jotaro.jpg
+  logo: ../img/Jotaro.jpg
+  favicon: ../img/Jotaro.jpg
   palette:
     scheme: 'slate'
     accent: 'yellow'

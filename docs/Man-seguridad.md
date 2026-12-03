@@ -2,7 +2,7 @@
 <p>Para empezar, tenemos que tener en cuenta que la seguridad dentro de un sistema operativo es una parte importante para protegernos antes cualquier ataque de virus.</p>
 <p>Las medidadas de prevención que nos ayudan son las siguientes;
 <ul>
-  <img src="../img/seguridad_operativo.png"  style="float: left; margin: 0 1.2rem 0.8rem 0; border-radius: 8px;">   <li>No descargar nada a través de páginas de dudosa procedencia y únicamente hacerlo desde las páginas que sean oficiales.
+  <img src="../img/seguridad_Operativo.png"  style="float: left; margin: 0 1.2rem 0.8rem 0; border-radius: 8px;">   <li>No descargar nada a través de páginas de dudosa procedencia y únicamente hacerlo desde las páginas que sean oficiales.
     <br>
     simpre al descargar algo como un archivo .exe, al ejecutarlo se abre una ventana donde nos muestra el nombre de la compañía y el origen desde donde se descargo.</li>
     <li>Descargar las actualizaciones/archivos a través de los mecanismos ofrecidos por el fabricante.</li>
