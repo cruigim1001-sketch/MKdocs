@@ -6,7 +6,7 @@ theme:
   name: material
   language: es
   logo: "../img/logo_seguridad.png"
-  favicon: "../img/favicon.ico"
+  favicon: "../img/logo_seguridad.png"
   palette:
     scheme: 'slate'
     accent: 'yellow'
