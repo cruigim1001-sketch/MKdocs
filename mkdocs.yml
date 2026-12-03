@@ -5,8 +5,7 @@ site_author: Cristian Ruiz Gimenez
 theme:
   name: material
   language: es
-  logo: "../img/logo_seguridad.png"
-  favicon: "../img/logo_seguridad.png"
+  logo: img/logo_seguridad.png
   palette:
     scheme: 'slate'
     accent: 'yellow'
