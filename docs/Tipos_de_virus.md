@@ -15,7 +15,7 @@
     <br>
     <li>Evitar entrar en los enlaces que sean adjuntados en los correos spam al igual que las descargas y bloquear sus imagenes</li>
     <br><br>
-   <li><h3><b>Ransomware</b></h3>Es un tipo de malware en el cual toma por completo el control del equipo y cifra información del equipo ya sea delicado o no, con el objetivo de pedir un rescate pidiendo dinero a cambio de liberar los archivos cifrados.</li>
+   <img src="../img/Ransomware-Attack.png"  style="float: left; margin: 0 1.2rem 0.8rem 0; border-radius: 8px;">  <li><h3><b>Ransomware</b></h3>Es un tipo de malware en el cual toma por completo el control del equipo y cifra información del equipo ya sea delicado o no, con el objetivo de pedir un rescate pidiendo dinero a cambio de liberar los archivos cifrados.</li>
     <br>
     <li><b>Cómo prevenir los ataques de ransomware</b> para evitar estos ataques hay que tener en cuenta lo siguiente;</li>
     <ul>
