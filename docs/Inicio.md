@@ -1,7 +1,7 @@
 Como e mencionado anteriormente, en esta página explicaré la base para empezar en la seguridad/precaución que hay que tener antes de llegar al siguiente punto.
 
 ### primeros pasos
-<img src="../img/introduccion.png" style="float: left; margin: 0 0 0.2rem 1rem; border-radius: 8px;">
+<img src="../img/introducción.png" style="float: left; margin: 0 0 0.8rem 1.2rem; border-radius: 8px;">
 Actualmente toda la gente se mueve por las redes sociales.
 
 Es decir,gracias a la tecnología nos han abierto una nueva puerta haca bastantes años atrás, donde todo se mueve a través de código que nadie puede llegar a ver a simple vista.
