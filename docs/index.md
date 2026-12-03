@@ -24,4 +24,5 @@
   }
 </style>
 ![Descripción](img/Skyrim_AEGold.png)
+<img src="img/Skyrim_AEGold.png" alt="Logotipo de The Elder Scrolls V: Skyrim Anniversary Edition, asociado a un videojuego de fantasía." class="imagen-pantalla-completa">
     
